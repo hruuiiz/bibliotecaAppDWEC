@@ -46,3 +46,13 @@ export function guardarPrestamos(listaPrestamos) {
     localStorage.setItem("prestamos" , JSON.stringify(listaPrestamos));
 }
 
+export function siguienteId(lista) {
+    let mayor = 0;
+    lista.forEach(elemento => {
+        if (elemento.id > mayor) {
+            mayor = elemento.id;
+        }
+    });
+    return mayor + 1;
+}
+

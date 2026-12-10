@@ -13,3 +13,15 @@
 .cajaError {
     border: 2px solid red;
 }
+
+/* Mensajes de error junto a cada caja del formulario */
+.error {
+    color: red;
+    margin-left: 5px;
+}
+
+/* Mensaje de que todo ha ido bien */
+.exito {
+    display: block;
+    color: green;
+}
