@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hugo",
+    "apellidos": "Administrador",
+    "correo": "admin@biblioteca.com",
+    "clave": "Admin123!",
+    "rol": "admin",
+    "fechaAlta": "2026-09-01"
+  },
+  {
+    "id": 2,
+    "nombre": "Marta",
+    "apellidos": "Bibliotecaria",
+    "correo": "bibliotecario@biblioteca.com",
+    "clave": "Biblio2026!",
+    "rol": "admin",
+    "fechaAlta": "2026-09-01"
+  },
+  {
+    "id": 3,
+    "nombre": "Ana",
+    "apellidos": "García López",
+    "correo": "ana@correo.com",
+    "clave": "Ana12345!",
+    "rol": "usuario",
+    "fechaAlta": "2026-09-01"
+  },
+  {
+    "id": 4,
+    "nombre": "Carlos",
+    "apellidos": "Pérez Ruiz",
+    "correo": "carlos@correo.com",
+    "clave": "Carlos123!",
+    "rol": "usuario",
+    "fechaAlta": "2026-09-01"
+  },
+  {
+    "id": 5,
+    "nombre": "Lucía",
+    "apellidos": "Martín Sánchez",
+    "correo": "lucia@correo.com",
+    "clave": "Lucia2026!",
+    "rol": "usuario",
+    "fechaAlta": "2026-09-01"
+  },
+  {
+    "id": 6,
+    "nombre": "Pablo",
+    "apellidos": "Gómez Díaz",
+    "correo": "pablo@correo.com",
+    "clave": "Pablo2026!",
+    "rol": "usuario",
+    "fechaAlta": "2026-09-01"
+  }
+]

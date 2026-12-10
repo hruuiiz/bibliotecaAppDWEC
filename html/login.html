@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca - Iniciar sesión</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/login.js" type="module"></script>
+</head>
+<body>
+    <h1>📚 Biblioteca</h1>
+    <h2>Iniciar sesión</h2>
+
+    <form>
+        <label for="correo">Correo:</label>
+        <input type="text" id="correo" placeholder="tucorreo@correo.com"><br>
+
+        <label for="clave">Contraseña:</label>
+        <input type="password" id="clave"><br>
+
+        <input type="checkbox" id="recordar">
+        <label for="recordar">Recordar mi correo</label><br>
+
+        <div id="error" class="oculto">Correo y/o contraseña incorrectos</div>
+
+        <button type="button" id="btnEntrar">Entrar</button>
+    </form>
+
+    <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* Oculta un elemento */
+.oculto {
+    display: none;
+}
+
+/* Muestra un mensaje de error en rojo */
+.visible {
+    display: block;
+    color: red;
+}
+
+/* Caja de texto con error: borde rojo */
+.cajaError {
+    border: 2px solid red;
+}
